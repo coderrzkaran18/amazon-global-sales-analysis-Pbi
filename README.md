@@ -53,7 +53,8 @@ It reflects my understanding of data visualization, dashboard design, and extrac
 
 ## Author
 
-Karan Kumar Chauhan
-B.Tech — Computer Science Engineering (Data Science)
-Email- krnchauhan53@gmail.com
+**Karan Kumar Chauhan**
+
+- GitHub: [@coderrzkaran18](https://github.com/coderrzkaran18)
+- LinkedIn: [Karan Chauhan](https://linkedin.com/in/krn18)
 
