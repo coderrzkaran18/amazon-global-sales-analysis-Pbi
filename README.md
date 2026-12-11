@@ -7,14 +7,6 @@ The goal was to transform raw sales data into a clear and visually structured re
 
 The dashboard focuses on making business data easy to understand through clean visuals and meaningful KPIs.
 
-## What this dashboard shows
-
-* Year-wise sales performance
-* Regional and market-level comparison
-* Product profitability insights
-* Top and bottom performing products
-* Customer-level profit contribution
-* Key metrics such as total sales, units sold, and returns
 
 ## Tools Used
 
@@ -35,15 +27,18 @@ A consistent theme and layout were applied to maintain clarity and readability.
 
 ## Files Included
 
-```
-amazon-sales-powerbi-dashboard
- ┣ Assets
- ┃ ┣ Amazon_logo.png
- ┃ ┣ theme.json
- ┣ global_superstore.xlsx
- ┣ pbi_dashboard.png
- ┣ Project1powerBi.pbix
- ┣ README.md
+```text
+amazon-sales-powerbi-dashboard/
+│
+├── 📁 Assets/
+│   ├── Amazon_logo.png
+│   └── theme.json
+│
+├── 📊 global_superstore.xlsx
+├── 📈 Project1powerBi.pbix
+├── 🖼️ pbi_dashboard.png
+│
+└── 📄 README.md
 ```
 
 ## About this project
