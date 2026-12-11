@@ -55,4 +55,5 @@ It reflects my understanding of data visualization, dashboard design, and extrac
 
 Karan Kumar Chauhan
 B.Tech — Computer Science Engineering (Data Science)
+Email- krnchauhan53@gmail.com
 
